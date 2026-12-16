@@ -18,13 +18,14 @@ warmth and clarity.
 
 | Product | Icon | Identity |
 | --- | --- | --- |
-| Btmus | <img src="assets/icons/btmus.png" alt="Btmus icon" width="88"> | Black wide organic shape, white sweeping cut, music note |
-| MAGO | <img src="assets/icons/mago.png" alt="MAGO icon" width="88"> | Burgundy wide organic shape, white sweeping cut, temple columns |
-| BT Dive | <img src="assets/icons/bt-dive.png" alt="BT Dive icon" width="88"> | Same shape and form, official BT Blue `#006491`, white cut, play triangle |
+| Btmus | <img src="assets/icons/btmus-ivory-liquid-1024.png" alt="Btmus icon" width="88"> | Black wide organic shape, white sweeping cut, music note |
+| MAGO | <img src="assets/icons/mago-gpt-ivory-liquid-1024.png" alt="MAGO icon" width="88"> | Burgundy wide organic shape, white sweeping cut, temple columns |
+| BT Dive | <img src="assets/icons/bt-dive-ivory-liquid-1024.png" alt="BT Dive icon" width="88"> | Same shape and form, official BT Blue `#006491`, white cut, play triangle |
 | BT DownloaderBot | <img src="assets/icons/bt-downloaderbot.png" alt="BT DownloaderBot icon" width="88"> | Blue wide organic shape, white cut, download arrow |
 
-App icons use the usual square / rounded-square container, including on
-Windows. See [`assets/icons/bt-dive-app-icon.png`](assets/icons/bt-dive-app-icon.png).
+App-icon squares use **Ivory Liquid**: a calm Warm Ivory centre with
+BT-palette liquid ceramic currents pouring in from the edges, chosen by
+Ahmed on 16 December 2026. The mark stays large and instantly readable.
 
 ## Official logo
 
