@@ -6,7 +6,7 @@ brand identity as new bt font" (upload `btfontbeja-1.0.zip`).
 **Supersedes:** btsansfont as the BT font, everywhere the Brand Book
 v1.0, the fluid-icons amendment, and `BT-IDENTITY-DEFAULT.md` name a
 BT typeface. btsansfont is retired as the current font; it remains in
-the archive (the BT archive) as history and must not
+the BT archive as history and must not
 be presented as the current BT font.
 
 ## The font
@@ -14,7 +14,7 @@ be presented as the current BT font.
 - **Name:** btfontbeja, version 1.0. CSS/internal family `btfontbeja`.
 - **Canonical files:** `typography/btfontbeja/` in this repository — `btfontbeja-Regular.ttf/.woff` (400), `btfontbeja-Medium.ttf/.woff`
   (500), `btfontbeja-Bold.ttf/.woff` (700), `btfontbeja.css`,
-  `OFL.txt`, `README.txt`, `preview.png`, `build.py`, `test.html`.
+  `OFL.txt`, `README.txt`, `preview.png`, `build.py`.
 - **Coverage:** 486 glyphs, 403 mapped characters per weight.
   Latin/French/UI complete for BT use. **No italics, no Arabic.**
 - **Character:** flared stem ends; alternate Q and figures are the
