@@ -27,6 +27,8 @@ App-icon squares use **Ivory Liquid**: a calm Warm Ivory centre with
 BT-palette liquid ceramic currents pouring in from the edges, chosen by
 Ahmed on 16 December 2026. The mark stays large and instantly readable. The shape is now 85% dominant colour + 15% palette fluid.
 
+See the [fluid product-icons amendment](brand-book/BT_BRAND_IDENTITY_AMENDMENT_FLUID_ICONS_2026-12-17.md): MAGO GPT, Btmus and BT Dive 85/15; BT Chairs 70/30 local only; parent logo solid.
+
 ## Official logo
 
 The black split-B / bold-T mark in
