@@ -1,1 +1,67 @@
-{"$schema":"https://design-tokens.github.io/community-group/format/","bt":{"color":{"blue":{"$description":"BT Blue, 12% of the palette","$type":"color","$value":"#006491"},"deep-black":{"$description":"18% of the palette","$type":"color","$value":"#141413"},"gray-brown":{"$description":"2% of the palette; 2.78:1 on ivory, not for normal text","$type":"color","$value":"#9E9688"},"nintendo-red":{"$description":"1% of the palette; exact HEX to confirm, do not guess","$type":"color","$value":null},"terracotta":{"$description":"BT Terracotta, 7% of the palette","$type":"color","$value":"#C04D36"},"warm-ivory":{"$description":"55% of the palette","$type":"color","$value":"#FAF9F5"},"warm-neutral":{"$description":"5% of the palette","$type":"color","$value":"#E5E1D6"}},"font":{"family":{"$description":"Experimental prototype; fallback required for missing glyphs","$type":"fontFamily","$value":["BT Flow Sans","system-ui","sans-serif"]},"weight":{"bold":{"$type":"fontWeight","$value":700},"light":{"$type":"fontWeight","$value":300},"medium":{"$type":"fontWeight","$value":500},"regular":{"$type":"fontWeight","$value":400}}}}}
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "bt": {
+    "color": {
+      "blue": {
+        "$description": "BT Blue, 12% of the palette",
+        "$type": "color",
+        "$value": "#006491"
+      },
+      "deep-black": {
+        "$description": "18% of the palette",
+        "$type": "color",
+        "$value": "#141413"
+      },
+      "gray-brown": {
+        "$description": "2% of the palette; 2.78:1 on ivory, not for normal text",
+        "$type": "color",
+        "$value": "#9E9688"
+      },
+      "nintendo-red": {
+        "$description": "1% of the palette; exact HEX to confirm, do not guess",
+        "$type": "color",
+        "$value": null
+      },
+      "terracotta": {
+        "$description": "BT Terracotta, 7% of the palette",
+        "$type": "color",
+        "$value": "#C04D36"
+      },
+      "warm-ivory": {
+        "$description": "55% of the palette",
+        "$type": "color",
+        "$value": "#FAF9F5"
+      },
+      "warm-neutral": {
+        "$description": "5% of the palette",
+        "$type": "color",
+        "$value": "#E5E1D6"
+      }
+    },
+    "font": {
+      "family": {
+        "$description": "btfontbeja, adopted 17 December 2026; modified derivative of DM Sans under SIL OFL 1.1; fallback only for missing glyphs/Arabic",
+        "$type": "fontFamily",
+        "$value": [
+          "btfontbeja",
+          "system-ui",
+          "sans-serif"
+        ]
+      },
+      "weight": {
+        "bold": {
+          "$type": "fontWeight",
+          "$value": 700
+        },
+        "medium": {
+          "$type": "fontWeight",
+          "$value": 500
+        },
+        "regular": {
+          "$type": "fontWeight",
+          "$value": 400
+        }
+      }
+    }
+  }
+}

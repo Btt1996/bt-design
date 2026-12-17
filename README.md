@@ -56,12 +56,19 @@ percentages. Machine-readable values live in
 
 ## Typography
 
-**BT Flow Sans** is BT's experimental custom typeface (Light, Regular,
-Medium, Bold). It is a prototype, not yet a production font: 79 mapped
-characters per weight, no Arabic/Derja, no French accents, no kerning or
-OpenType features yet. Use a licensed fallback for missing glyphs and never
-silently substitute another primary font. Details in
-[`typography/README.md`](typography/README.md).
+**btfontbeja** is the BT font, adopted by Ahmed on 17 December 2026,
+superseding btsansfont. Regular 400, Medium 500 and Bold 700 live in
+[`typography/btfontbeja/`](typography/btfontbeja/) as TTF and WOFF,
+with `btfontbeja.css` for web use. 486 glyphs, 403 mapped characters
+per weight, Latin/French/UI complete; no italics and no Arabic, so a
+fallback is allowed only for missing glyphs, never as a silent
+replacement.
+
+Honest origin: btfontbeja is a modified derivative of DM Sans under
+the SIL Open Font License 1.1, not an original or proprietary BT
+typeface; the OFL ships with the font. Details in
+[`typography/README.md`](typography/README.md) and the
+[btfontbeja amendment](brand-book/BT_BRAND_IDENTITY_AMENDMENT_BTFONTBEJA_2026-12-17.md).
 
 ## Source of truth
 
@@ -81,8 +88,9 @@ silently substitute another primary font. Details in
 - Product icons: correct board confirmed 16 December 2026; BT Dive
   recoloured to official BT Blue. Clean vector redraws still needed for the
   raster product icons.
-- BT Flow Sans: experimental prototype in use on the portfolio with
-  fallback for missing glyphs.
+- btfontbeja: adopted as the BT font 17 December 2026, superseding
+  btsansfont; in use on the BT Rebrand Space, the portfolio and the
+  Btmus site, and the default for every future project.
 - Still open: Nintendo Red HEX, dark-mode specification, final product-icon
   vectors, Arabic companion typeface, cat character sheet, motion tokens.
 

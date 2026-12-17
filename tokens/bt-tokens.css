@@ -1,5 +1,7 @@
 /* BT design tokens — Brand Book v1.0, 16 December 2026.
-   Nintendo Red HEX is unconfirmed: do not guess it. */
+   Typography: btfontbeja, adopted 17 December 2026 (see
+   typography/README.md). Nintendo Red HEX is unconfirmed:
+   do not guess it. */
 :root {
   --bt-warm-ivory: #FAF9F5;   /* 55% */
   --bt-deep-black: #141413;   /* 18% */
@@ -9,5 +11,5 @@
   --bt-gray-brown: #9E9688;   /* 2% — not for normal text on ivory (2.78:1) */
   /* --bt-nintendo-red: to confirm (1%) */
 
-  --bt-font-family: "BT Flow Sans", system-ui, sans-serif;
+  --bt-font-family: "btfontbeja", system-ui, sans-serif;
 }
