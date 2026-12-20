@@ -19,7 +19,7 @@ warmth and clarity.
 | Product | Icon | Identity |
 | --- | --- | --- |
 | Btmus | <img src="assets/icons/btmus-deep-sea.svg" alt="Btmus icon" width="88"> | Deep-sea liquid square, ivory wide organic shape, music note, red vein |
-| BT MAGO | <img src="assets/icons/mago-gpt-fluid-85-15-1024.png" alt="BT MAGO icon" width="88"> | Burgundy wide organic shape, white sweeping cut, temple columns |
+| BT MAGO | <img src="assets/icons/bt-mago-fluid-85-15-1024.png" alt="BT MAGO icon" width="88"> | Burgundy wide organic shape, white sweeping cut, temple columns |
 | BT Dive | <img src="assets/icons/bt-dive-fluid-85-15-1024.png" alt="BT Dive icon" width="88"> | Same shape and form, official BT Blue `#006491`, white cut, play triangle |
 | BT Door Glide | <img src="assets/icons/bt-door-glide.svg" alt="BT Door Glide icon" width="88"> | Green liquid with blue currents, ivory wide organic shape, centred Android head |
 | BT DownloaderBot | <img src="assets/icons/bt-downloaderbot.png" alt="BT DownloaderBot icon" width="88"> | Blue wide organic shape, white cut, download arrow |
