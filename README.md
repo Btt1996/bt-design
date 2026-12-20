@@ -18,17 +18,18 @@ warmth and clarity.
 
 | Product | Icon | Identity |
 | --- | --- | --- |
-| Btmus | <img src="assets/icons/btmus-deep-sea.svg" alt="Btmus icon" width="88"> | Deep-sea liquid square, ivory wide organic shape, music note, red vein |
-| BT MAGO | <img src="assets/icons/bt-mago-v2-crimson-1024.png" alt="BT MAGO icon" width="88"> | Crimson liquid, ivory BT shape, burgundy Tanit-M cut |
-| BT Dive | <img src="assets/icons/bt-dive-fluid-85-15-1024.png" alt="BT Dive icon" width="88"> | Same shape and form, official BT Blue `#006491`, white cut, play triangle |
+| BT Door Dive | <img src="assets/icons/bt-dive-fluid-85-15-1024.png" alt="BT Door Dive icon" width="88"> | Same shape and form, official BT Blue `#006491`, white cut, play triangle |
 | BT Door Glide | <img src="assets/icons/bt-door-glide.svg" alt="BT Door Glide icon" width="88"> | Green liquid with blue currents, ivory wide organic shape, centred Android head |
+| BT MAGO | <img src="assets/icons/bt-mago-v2-crimson-1024.png" alt="BT MAGO icon" width="88"> | Crimson liquid, ivory BT shape, burgundy Tanit-M cut |
+| BT Chairs | <img src="assets/icons/bt-chairs-v2-blue-1024.png" alt="BT Chairs icon" width="88"> | Blue liquid, ivory wide organic shape, dark-blue table with chair arc |
+| Btmus | <img src="assets/icons/btmus-deep-sea.svg" alt="Btmus icon" width="88"> | Deep-sea liquid square, ivory wide organic shape, music note, red vein |
 | BT DownloaderBot | <img src="assets/icons/bt-downloaderbot.png" alt="BT DownloaderBot icon" width="88"> | Blue wide organic shape, white cut, download arrow |
 
 App-icon squares use **Ivory Liquid**: a calm Warm Ivory centre with
 BT-palette liquid ceramic currents pouring in from the edges, chosen by
 Ahmed on 16 December 2026. The mark stays large and instantly readable. The shape is now 85% dominant colour + 15% palette fluid.
 
-See the [fluid product-icons amendment](brand-book/BT_BRAND_IDENTITY_AMENDMENT_FLUID_ICONS_2026-12-17.md): BT MAGO (formerly MAGO GPT), Btmus and BT Dive 85/15; BT Chairs 70/30 local only; parent logo solid.
+See the [fluid product-icons amendment](brand-book/BT_BRAND_IDENTITY_AMENDMENT_FLUID_ICONS_2026-12-17.md): BT MAGO (formerly MAGO GPT), Btmus and BT Dive 85/15; BT Chairs crimson-style v2 blue table-arc (current logo); parent logo solid.
 
 ## Official logo
 
